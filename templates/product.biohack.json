@@ -250,11 +250,22 @@
         "padding_top": 36,
         "padding_bottom": 28
       }
+    },
+    "custom_liquid_fGWULG": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div data-cod-releasit data-variante=\"{{ product.selected_or_first_available_variant.id }}\" hidden></div>\n<script src=\"/apps/cod/form.js\" defer></script>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
     "product_landing_images_QHWXTk",
     "main",
-    "related-products"
+    "related-products",
+    "custom_liquid_fGWULG"
   ]
 }
