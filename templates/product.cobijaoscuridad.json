@@ -52,6 +52,16 @@
             "padding_bottom": 0
           }
         },
+        "image_V7BA78": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/07_cobija.png",
+            "alt_text": "",
+            "click_action": "open_releasit",
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
         "image_baB96z": {
           "type": "image",
           "settings": {
@@ -66,16 +76,6 @@
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/06_cobija.png",
-            "alt_text": "",
-            "click_action": "open_releasit",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "image_V7BA78": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/07_cobija.png",
             "alt_text": "",
             "click_action": "open_releasit",
             "padding_top": 0,
@@ -188,9 +188,9 @@
         "cta_releasit_QqpYrE",
         "image_676UP8",
         "image_TQxcb3",
+        "image_V7BA78",
         "image_baB96z",
         "image_eidqGb",
-        "image_V7BA78",
         "image_knei4j",
         "image_CaL8L3",
         "cta_releasit_rmnKFG",
