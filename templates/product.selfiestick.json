@@ -62,6 +62,16 @@
             "padding_bottom": 0
           }
         },
+        "cta_releasit_J7TwKN": {
+          "type": "cta_releasit",
+          "settings": {
+            "btn_bg_color": "#5b3f8c",
+            "btn_text_color": "#000000",
+            "animation_type": "shake",
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
         "image_eidqGb": {
           "type": "image",
           "settings": {
@@ -99,6 +109,7 @@
         "image_676UP8",
         "image_TQxcb3",
         "image_baB96z",
+        "cta_releasit_J7TwKN",
         "image_eidqGb",
         "image_V7BA78",
         "image_knei4j"
