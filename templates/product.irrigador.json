@@ -15,7 +15,7 @@
         "image_nRQRjE": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/01_allday.png",
+            "image": "shopify://shop_images/01_pagina_a23c42e5-406c-404b-b7f3-6298aee6b381.jpg",
             "alt_text": "",
             "click_action": "open_releasit",
             "padding_top": 0,
@@ -25,7 +25,7 @@
         "cta_releasit_QqpYrE": {
           "type": "cta_releasit",
           "settings": {
-            "btn_bg_color": "#5B3F8C",
+            "btn_bg_color": "#5b3f8c",
             "btn_text_color": "#000000",
             "animation_type": "shake",
             "padding_top": 0,
@@ -35,7 +35,7 @@
         "image_676UP8": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/03_allday.png",
+            "image": "shopify://shop_images/02_pagina_8c32b9f9-8ca1-4b3c-be58-a5a7aeac55e1.jpg",
             "alt_text": "",
             "click_action": "open_releasit",
             "padding_top": 0,
@@ -45,87 +45,7 @@
         "image_TQxcb3": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/04_allday.png",
-            "alt_text": "",
-            "click_action": "open_releasit",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "image_baB96z": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/05_allday.png",
-            "alt_text": "",
-            "click_action": "open_releasit",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "image_eidqGb": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/06_allday.png",
-            "alt_text": "",
-            "click_action": "open_releasit",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "image_V7BA78": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/07_allday.png",
-            "alt_text": "",
-            "click_action": "open_releasit",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "image_knei4j": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/08_allday.png",
-            "alt_text": "",
-            "click_action": "open_releasit",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "image_CaL8L3": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/09_allday.png",
-            "alt_text": "",
-            "click_action": "open_releasit",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "cta_releasit_rmnKFG": {
-          "type": "cta_releasit",
-          "settings": {
-            "btn_bg_color": "#5B3F8C",
-            "btn_text_color": "#000000",
-            "animation_type": "none",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "image_jLPDaH": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/10_allday.png",
-            "alt_text": "",
-            "click_action": "open_releasit",
-            "padding_top": 0,
-            "padding_bottom": 0
-          }
-        },
-        "image_dYzf8b": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/11_allday.png",
+            "image": "shopify://shop_images/03_pagina_96965509-5481-428f-b1ed-aa5f4e0c86fa.jpg",
             "alt_text": "",
             "click_action": "open_releasit",
             "padding_top": 0,
@@ -135,47 +55,57 @@
         "cta_releasit_JJpCyd": {
           "type": "cta_releasit",
           "settings": {
-            "btn_bg_color": "#5B3F8C",
+            "btn_bg_color": "#5b3f8c",
             "btn_text_color": "#000000",
             "animation_type": "none",
             "padding_top": 0,
             "padding_bottom": 0
           }
         },
-        "image_khftMN": {
+        "image_baB96z": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/12_allday.png",
+            "image": "shopify://shop_images/04_pagina_d7ab2e0f-8d02-429d-a7bb-b3e93141ed56.jpg",
             "alt_text": "",
             "click_action": "open_releasit",
             "padding_top": 0,
             "padding_bottom": 0
           }
         },
-        "image_i6GtQ9": {
+        "image_eidqGb": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/13_allday.png",
+            "image": "shopify://shop_images/05_pagina_7eee3bd3-bc6d-4c89-8736-f54a6bb06d5e.jpg",
             "alt_text": "",
             "click_action": "open_releasit",
             "padding_top": 0,
             "padding_bottom": 0
           }
         },
-        "image_PqTpEG": {
+        "cta_releasit_CmDgNN": {
+          "type": "cta_releasit",
+          "settings": {
+            "btn_bg_color": "#5b3f8c",
+            "btn_text_color": "#000000",
+            "animation_type": "none",
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
+        "image_V7BA78": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/14_allday.png",
+            "image": "shopify://shop_images/06_pagina_9f5aa453-2609-494a-90f9-ab9d8633cf66.jpg",
             "alt_text": "",
             "click_action": "open_releasit",
             "padding_top": 0,
             "padding_bottom": 0
           }
         },
-        "image_jr9pQc": {
+        "image_knei4j": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/15_allday.png",
+            "image": "shopify://shop_images/07_pagina_4fbc027e-a59f-40e1-a556-256ccdf881ac.jpg",
             "alt_text": "",
             "click_action": "open_releasit",
             "padding_top": 0,
@@ -188,19 +118,12 @@
         "cta_releasit_QqpYrE",
         "image_676UP8",
         "image_TQxcb3",
+        "cta_releasit_JJpCyd",
         "image_baB96z",
         "image_eidqGb",
+        "cta_releasit_CmDgNN",
         "image_V7BA78",
-        "image_knei4j",
-        "image_CaL8L3",
-        "cta_releasit_rmnKFG",
-        "image_jLPDaH",
-        "image_dYzf8b",
-        "cta_releasit_JJpCyd",
-        "image_khftMN",
-        "image_i6GtQ9",
-        "image_PqTpEG",
-        "image_jr9pQc"
+        "image_knei4j"
       ],
       "name": "Landing de imágenes",
       "settings": {
